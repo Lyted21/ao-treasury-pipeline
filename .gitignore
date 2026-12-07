@@ -1,0 +1,29 @@
+# API key: never in git
+api_key.txt
+*.key
+
+# Real profiles (suppliers, NIFs, bank accounts, page corrections).
+# Only the fictional demo profile is public.
+profiles/*
+!profiles/demo.py
+
+# Client data: invoices, statements, journals, payroll, AGT lists
+invoices/
+extrato/
+salarios/
+output/
+*.pdf
+*.xlsx
+*.xlsm
+*.csv
+# ...except the generated demo files, added back explicitly in demo/
+!demo/**
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# the scanner's private extra terms
+.denylist

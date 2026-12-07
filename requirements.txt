@@ -1,0 +1,4 @@
+# the pipeline (tested with these versions)
+anthropic>=0.116
+openpyxl>=3.1.5
+pymupdf>=1.28

@@ -1,0 +1,25 @@
+extracto: statement_bank01.pdf
+20 movimentos  2026-03-02 a 2026-03-31
+BANCO_CX=Bank01 (43111)  DIARIO=20
+saldo inicial       1,250,000.00
+  1 entradas       3,500,000.00
+ 19 saidas        -3,172,063.00
+saldo final         1,577,937.00
+
+saldos conferem de ponta a ponta.
+2 linhas de IVA bancario, 2 confirmadas a 14% do encargo anterior
+
+11 de 13 facturas emparelhadas (85%) em 10 movimentos
+   valor            7
+   retencao         1
+   soma             1
+   tolerancia       1
+
+   2 facturas sem movimento (caixa? outra conta? outro mes?)
+      invoices_bank01.pdf#p4         2026-03-08        30,000.00  FR PEN2026/1187        GASOLEO - Bomba:4 Mangueira:1
+      invoices_bank01.pdf#p13        2026-03-23       489,060.00  (sem numero)           Varao de aco 12mm (barra 12m)
+
+   9 movimentos sem factura
+
+21 linhas -> output/demo/upload_filled.xlsx
+   folha 'Extrato_Tesouraria', linhas 5 a 25 (a folha Upload calcula-se sozinha)

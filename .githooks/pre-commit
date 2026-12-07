@@ -1,0 +1,26 @@
+#!/bin/sh
+# Refuses a commit that would publish real data, a secret or a private e-mail.
+# Enabled with:  git config core.hooksPath .githooks
+
+email=$(git config user.email)
+case "$email" in
+  *@users.noreply.github.com) ;;
+  *)
+    echo "pre-commit: o e-mail dos commits e '$email'. Usa o endereco noreply do GitHub"
+    echo "  (Settings > Emails):  git config user.email <id>+<utilizador>@users.noreply.github.com"
+    exit 1 ;;
+esac
+
+python tools/scan_public.py --staged || {
+  echo "pre-commit: commit recusado pelo scan_public.py (ver acima)"
+  exit 1
+}
+
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --staged --redact --no-banner || {
+    echo "pre-commit: commit recusado pelo gitleaks"
+    exit 1
+  }
+else
+  echo "pre-commit: gitleaks nao esta instalado - so o scan_public.py correu"
+fi

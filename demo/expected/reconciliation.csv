@@ -1,0 +1,9 @@
+﻿TIPO;LINHA_EXCEL;ORIGEM;DATA;DESCRICAO;VALOR;FACTURA;CONTA;METODO;PORQUE_REVER
+LINHA;5;;2026-03-02;Transf. Recebida Imobiliaria Horizonte;3,500,000.00;;4811;(sem regra de extracto) -> 4811;movimento sem factura associada - fica em 4811
+LINHA;13;invoices_bank01.pdf#p7;2026-03-12;"Computador portatil 15,6"" i5 16GB; Rato optico sem fio";603,630.00;FT LV2026/0307;11512;[soma] ;um pagamento de 736,440.00 fecha exactamente com 2 facturas do mesmo fornecedor
+LINHA;14;invoices_bank01.pdf#p6;2026-03-12;"Papel fotocopia A4 80g (resma); Toner HP 85A preto; Caneta e";132,810.00;FT LV2026/0301;75217;[soma] ;um pagamento de 736,440.00 fecha exactamente com 2 facturas do mesmo fornecedor
+LINHA;17;invoices_bank01.pdf#p10;2026-03-18;"Mao de obra - revisao geral da viatura LD-00-00-XX; Diagnost";258,000.00;FT ORV2026/0042;75226;[retencao] ;retencao de 15,600.00 (6.5% de 240,000.00) retida no pagamento
+LINHA;18;invoices_bank01.pdf#p11;2026-03-20;Fornecimento e montagem de gradeamento metalico;455,000.00;FT SPN2026/0019;7131;[tolerancia] ;diferenca de -1,000.00 entre a factura e o banco (abaixo do limite de 2,500) - CONFIRMAR | factura 456,000.00 vs banco 455,000.00 (+1,000.00) - abaixo do limite de 2,500, mantive a conta
+LINHA;22;;2026-03-26;Pagamento Fornecedor Diversos;75,000.00;;4811;(sem regra de extracto) -> 4811;movimento sem factura associada - fica em 4811 | sem factura que corresponda a este valor
+FACTURA SEM MOVIMENTO;-;invoices_bank01.pdf#p4;2026-03-08;GASOLEO - Bomba:4 Mangueira:1;30,000.00;FR PEN2026/1187;75213;-;nao encontrei este valor no extracto - paga em caixa, noutra conta, ou noutro mes
+FACTURA SEM MOVIMENTO;-;invoices_bank01.pdf#p13;2026-03-23;Varao de aco 12mm (barra 12m);489,060.00;;4811;-;nao encontrei este valor no extracto - paga em caixa, noutra conta, ou noutro mes

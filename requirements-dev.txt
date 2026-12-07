@@ -1,0 +1,5 @@
+-r requirements.txt
+# tests
+pytest>=9
+# demo/make_samples.py only (rebuilding the demo month)
+pillow>=11

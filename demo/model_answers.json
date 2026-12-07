@@ -1,0 +1,585 @@
+{
+ "model": "claude-sonnet-4-6",
+ "recorded": "2026-12-07",
+ "pages": {
+  "invoices_bank01.pdf#p1": {
+   "source_file": "invoices_bank01.pdf#p1",
+   "supplier_name": "FERRAGENS SOL NASCENTE, LDA",
+   "supplier_nif": "5999100017",
+   "doc_number": "FT FSN2026/0412",
+   "doc_type": "FT",
+   "doc_date": "2026-03-02",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Cimento Portland 42,5 saco 50kg",
+     "quantity": 40,
+     "unit_price": 7800.0,
+     "amount": 312000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Tinta de agua branca 20L",
+     "quantity": 4,
+     "unit_price": 38500.0,
+     "amount": 154000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Areia lavada (m3)",
+     "quantity": 3,
+     "unit_price": 25000.0,
+     "amount": 75000.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 541000.0,
+   "total_vat": 75740.0,
+   "total_gross": 616740.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 541000.0,
+     "vat": 75740.0,
+     "gross": 616740.0
+    }
+   ],
+   "paid": false,
+   "notes": "Document is marked \"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\" (fictitious document for demonstration purposes, no fiscal value). No PAGO stamp present; doc_type is FT so paid=false. Retention not mentioned."
+  },
+  "invoices_bank01.pdf#p2": {
+   "source_file": "invoices_bank01.pdf#p2",
+   "supplier_name": "CASA DAS FERRAMENTAS KILAMBA (SU), LDA",
+   "supplier_nif": "5999200024",
+   "doc_number": "FT CFK2026/0088",
+   "doc_type": "FT",
+   "doc_date": "2026-03-04",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Balde de obra 12L",
+     "quantity": 6,
+     "unit_price": 2500.0,
+     "amount": 15000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Broca SDS 10mm",
+     "quantity": 4,
+     "unit_price": 4200.0,
+     "amount": 16800.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Rolo de pintura 23cm",
+     "quantity": 5,
+     "unit_price": 3100.0,
+     "amount": 15500.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Martelo de unhas",
+     "quantity": 2,
+     "unit_price": 6800.0,
+     "amount": 13600.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 60900.0,
+   "total_vat": 8526.0,
+   "total_gross": 69426.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 60900.0,
+     "vat": 8526.0,
+     "gross": 69426.0
+    }
+   ],
+   "paid": false,
+   "notes": "Document is marked \"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\" (fictitious document, no fiscal value). No \"PAGO\" stamp present; doc_type is FT so paid=false. No retention indicated."
+  },
+  "invoices_bank01.pdf#p3": {
+   "source_file": "invoices_bank01.pdf#p3",
+   "supplier_name": "RESTAURANTE MARGINAL AZUL, LDA",
+   "supplier_nif": "5999300031",
+   "doc_number": "FR MA2026/2231",
+   "doc_type": "FR",
+   "doc_date": "2026-03-05",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Prego no prato",
+     "quantity": 3,
+     "unit_price": 6500.0,
+     "amount": 19500.0,
+     "vat_rate": 7
+    },
+    {
+     "description": "Cerveja Cuca 33cl",
+     "quantity": 3,
+     "unit_price": 1000.0,
+     "amount": 3000.0,
+     "vat_rate": 7
+    },
+    {
+     "description": "Agua 1,5L",
+     "quantity": 2,
+     "unit_price": 800.0,
+     "amount": 1600.0,
+     "vat_rate": 7
+    }
+   ],
+   "total_net": 24100.0,
+   "total_vat": 1687.0,
+   "total_gross": 25787.0,
+   "retention": 0.0,
+   "vat_summary": [],
+   "paid": true,
+   "notes": "No Resumo IVA table printed. All lines carry IVA 7%. Payment method stated as Cartão Multicaixa, and document type is FR (Fatura-Recibo), so paid=true. Document is marked as fictitious/demonstration (DOCUMENTO FICTICIO / DEMONSTRACAO)."
+  },
+  "invoices_bank01.pdf#p4": {
+   "source_file": "invoices_bank01.pdf#p4",
+   "supplier_name": "POSTO DE COMBUSTIVEL ESTRADA NOVA, LDA",
+   "supplier_nif": "5999600063",
+   "doc_number": "FR PEN2026/1187",
+   "doc_type": "FR",
+   "doc_date": "2026-03-08",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "GASOLEO - Bomba:4 Mangueira:1",
+     "quantity": 75,
+     "unit_price": 400.0,
+     "amount": 30000.0,
+     "vat_rate": 0.0
+    }
+   ],
+   "total_net": 30000.0,
+   "total_vat": 0.0,
+   "total_gross": 30000.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 0.0,
+     "net": 30000.0,
+     "vat": 0.0,
+     "gross": 30000.0
+    }
+   ],
+   "paid": true,
+   "notes": "Payment method stated as \"Numerario\" (cash). Document is marked as \"DOCUMENTO FICTICIO / DEMONSTRACAO\" — this is a sample/demo invoice."
+  },
+  "invoices_bank01.pdf#p5": {
+   "source_file": "invoices_bank01.pdf#p5",
+   "supplier_name": "FARMACIA BEM ESTAR, LDA",
+   "supplier_nif": "5999700079",
+   "doc_number": "FR FBE2026/0954",
+   "doc_type": "FR",
+   "doc_date": "2026-03-09",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Paracetamol 500mg cx20",
+     "quantity": 3,
+     "unit_price": 1250.0,
+     "amount": 3750.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Ligadura elastica 10cm",
+     "quantity": 4,
+     "unit_price": 900.0,
+     "amount": 3600.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Pomada anti-inflamatoria 50g",
+     "quantity": 1,
+     "unit_price": 3400.0,
+     "amount": 3400.0,
+     "vat_rate": 0.0
+    }
+   ],
+   "total_net": 10750.0,
+   "total_vat": 0.0,
+   "total_gross": 10750.0,
+   "retention": 0.0,
+   "vat_summary": [],
+   "paid": true,
+   "notes": "Document is marked as fictitious/demonstration (DOCUMENTO FICTICIO / DEMONSTRACAO). Payment made by Cartao Multicaixa. No Resumo IVA table printed; all lines are at 0% VAT as stated explicitly on each line."
+  },
+  "invoices_bank01.pdf#p6": {
+   "source_file": "invoices_bank01.pdf#p6",
+   "supplier_name": "PAPELARIA E INFORMATICA LETRA VIVA, LDA",
+   "supplier_nif": "5999800086",
+   "doc_number": "FT LV2026/0301",
+   "doc_type": "FT",
+   "doc_date": "2026-03-10",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Papel fotocopia A4 80g (resma)",
+     "quantity": 10,
+     "unit_price": 4500.0,
+     "amount": 45000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Toner HP 85A preto",
+     "quantity": 2,
+     "unit_price": 32000.0,
+     "amount": 64000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Caneta esferografica azul cx50",
+     "quantity": 1,
+     "unit_price": 7500.0,
+     "amount": 7500.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 116500.0,
+   "total_vat": 16310.0,
+   "total_gross": 132810.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 116500.0,
+     "vat": 16310.0,
+     "gross": 132810.0
+    }
+   ],
+   "paid": false,
+   "notes": "Document is marked \"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\" (fictitious document for demonstration purposes, no fiscal value). No PAGO stamp present; doc_type is FT so paid=false. No retention mentioned."
+  },
+  "invoices_bank01.pdf#p7": {
+   "source_file": "invoices_bank01.pdf#p7",
+   "supplier_name": "PAPELARIA E INFORMATICA LETRA VIVA, LDA",
+   "supplier_nif": "5999800086",
+   "doc_number": "FT LV2026/0307",
+   "doc_type": "FT",
+   "doc_date": "2026-03-11",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Computador portatil 15,6\" i5 16GB",
+     "quantity": 1,
+     "unit_price": 520000.0,
+     "amount": 520000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Rato optico sem fio",
+     "quantity": 1,
+     "unit_price": 9500.0,
+     "amount": 9500.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 529500.0,
+   "total_vat": 74130.0,
+   "total_gross": 603630.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 529500.0,
+     "vat": 74130.0,
+     "gross": 603630.0
+    }
+   ],
+   "paid": false,
+   "notes": "Document is marked \"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\" (fictitious/demo document, no fiscal value). No PAGO stamp present; doc type is FT so paid=false. No retention mentioned."
+  },
+  "invoices_bank01.pdf#p8": {
+   "source_file": "invoices_bank01.pdf#p8",
+   "supplier_name": "REDE MOVEL EXEMPLO, S.A.",
+   "supplier_nif": "5999900093",
+   "doc_number": "FT RME2026/55102",
+   "doc_type": "FT",
+   "doc_date": "2026-03-12",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Pacote internet movel 30GB - Marco",
+     "quantity": 4,
+     "unit_price": 9500.0,
+     "amount": 38000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Recarga de saldo",
+     "quantity": 2,
+     "unit_price": 5000.0,
+     "amount": 10000.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 48000.0,
+   "total_vat": 6720.0,
+   "total_gross": 54720.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 48000.0,
+     "vat": 6720.0,
+     "gross": 54720.0
+    }
+   ],
+   "paid": false,
+   "notes": "Document is marked as fictitious / for demonstration purposes only (\"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\"). No PAGO stamp present; doc_type is FT so paid=false. The Resumo IVA table shows only one VAT rate (14%). The gross column in the Resumo IVA is not explicitly printed but is derived as 48000+6720=54720, consistent with the Total printed on the invoice."
+  },
+  "invoices_bank01.pdf#p9": {
+   "source_file": "invoices_bank01.pdf#p9",
+   "supplier_name": "LINHAS AEREAS EXEMPLO, S.A.",
+   "supplier_nif": "5998100010",
+   "doc_number": "FR LAE2026/7719",
+   "doc_type": "FR",
+   "doc_date": "2026-03-13",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Bilhete de passagem aerea Luanda-Lubango-Luanda",
+     "quantity": 1,
+     "unit_price": 145000.0,
+     "amount": 145000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Taxas aeroportuarias",
+     "quantity": 1,
+     "unit_price": 18500.0,
+     "amount": 18500.0,
+     "vat_rate": 0.0
+    }
+   ],
+   "total_net": 163500.0,
+   "total_vat": 20300.0,
+   "total_gross": 183800.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 0.0,
+     "net": 18500.0,
+     "vat": 0.0,
+     "gross": 18500.0
+    },
+    {
+     "rate": 14.0,
+     "net": 145000.0,
+     "vat": 20300.0,
+     "gross": 165300.0
+    }
+   ],
+   "paid": true,
+   "notes": "Payment method stated as \"Transferencia bancaria\". Document is marked as fictitious/demo (\"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\"). Vat summary gross for Taxa 14% row derived as 145000+20300=165300 (not explicitly printed per row in the Resumo IVA table, only net and VAT columns shown; row gross computed accordingly)."
+  },
+  "invoices_bank01.pdf#p10": {
+   "source_file": "invoices_bank01.pdf#p10",
+   "supplier_name": "OFICINA AUTO RODA VIVA, LDA",
+   "supplier_nif": "5998200027",
+   "doc_number": "FT ORV2026/0042",
+   "doc_type": "FT",
+   "doc_date": "2026-03-16",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Mao de obra - revisao geral da viatura LD-00-00-XX",
+     "quantity": 1,
+     "unit_price": 200000.0,
+     "amount": 200000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Diagnostico electronico",
+     "quantity": 1,
+     "unit_price": 40000.0,
+     "amount": 40000.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 240000.0,
+   "total_vat": 33600.0,
+   "total_gross": 273600.0,
+   "retention": 15600.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 240000.0,
+     "vat": 33600.0,
+     "gross": 273600.0
+    }
+   ],
+   "paid": false,
+   "notes": "Retention na fonte of 6.5% applied: 240000.00 × 6.5% = 15600.00. Total a pagar (net of retention) = 258000.00. No PAGO stamp; doc type is FT so paid=false. The Resumo IVA table shows only one VAT rate row (Taxa 14%): Incidencia 240000.00, IVA 33600.00; gross (273600.00) is implied. Document is marked as fictitious/demonstration."
+  },
+  "invoices_bank01.pdf#p11": {
+   "source_file": "invoices_bank01.pdf#p11",
+   "supplier_name": "SERRALHARIA PONTE NOVA, LDA",
+   "supplier_nif": "5998765430",
+   "doc_number": "FT SPN2026/0019",
+   "doc_type": "FT",
+   "doc_date": "2026-03-17",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Fornecimento e montagem de gradeamento metalico",
+     "quantity": 1,
+     "unit_price": 400000.0,
+     "amount": 400000.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 400000.0,
+   "total_vat": 56000.0,
+   "total_gross": 456000.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 400000.0,
+     "vat": 56000.0,
+     "gross": 456000.0
+    }
+   ],
+   "paid": false,
+   "notes": "No PAGO stamp present and doc_type is FT (not FR), so paid=false. No retention mentioned. Document is marked as fictitious/demo (\"DOCUMENTO FICTICIO - GERADO PARA DEMONSTRACAO - SEM VALOR FISCAL\")."
+  },
+  "invoices_bank01.pdf#p12": {
+   "source_file": "invoices_bank01.pdf#p12",
+   "supplier_name": "SUPERMERCADO CESTA CHEIA, S.A.",
+   "supplier_nif": "5999500055",
+   "doc_number": "FR CC2026/88410",
+   "doc_type": "FR",
+   "doc_date": "2026-03-20",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Leite UHT meio gordo 1L",
+     "quantity": 6,
+     "unit_price": 650.0,
+     "amount": 3900.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Acucar branco 1kg",
+     "quantity": 2,
+     "unit_price": 900.0,
+     "amount": 1800.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Bolacha Maria 200g",
+     "quantity": 4,
+     "unit_price": 375.0,
+     "amount": 1500.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 7200.0,
+   "total_vat": 210.0,
+   "total_gross": 7410.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 0.0,
+     "net": 5700.0,
+     "vat": 0.0,
+     "gross": 5700.0
+    },
+    {
+     "rate": 14.0,
+     "net": 1500.0,
+     "vat": 210.0,
+     "gross": 1710.0
+    }
+   ],
+   "paid": true,
+   "notes": "No printed \"Resumo IVA\" table is present on the document. The VAT summary was reconstructed from the line-level VAT rate annotations (IVA 0% for Leite and Açúcar, IVA 14% for Bolacha Maria). The 210,00 AKZ IVA shown on the invoice matches 14% × 1 500,00. Document marked \"DOCUMENTO FICTICIO / DEMONSTRACAO\". Payment method stated as Cartão Multicaixa, and doc type is FR (Fatura-Recibo), so paid = true."
+  },
+  "invoices_bank01.pdf#p13": {
+   "source_file": "invoices_bank01.pdf#p13",
+   "supplier_name": "FERRAGENS SOL NASCENTE, LDA",
+   "supplier_nif": "5999100017",
+   "doc_number": "PP FSN2026/0031",
+   "doc_type": "PP",
+   "doc_date": "2026-03-23",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Varao de aco 12mm (barra 12m)",
+     "quantity": 50,
+     "unit_price": 6900.0,
+     "amount": 345000.0,
+     "vat_rate": 14
+    },
+    {
+     "description": "Arame recozido (rolo 25kg)",
+     "quantity": 4,
+     "unit_price": 21000.0,
+     "amount": 84000.0,
+     "vat_rate": 14
+    }
+   ],
+   "total_net": 429000.0,
+   "total_vat": 60060.0,
+   "total_gross": 489060.0,
+   "retention": 0.0,
+   "vat_summary": [
+    {
+     "rate": 14.0,
+     "net": 429000.0,
+     "vat": 60060.0,
+     "gross": 489060.0
+    }
+   ],
+   "paid": false,
+   "notes": "This is a pro-forma invoice (Factura Pro-Forma). The document explicitly states \"Este documento nao serve de factura. Validade: 15 dias.\" (This document does not serve as an invoice. Validity: 15 days.) No PAGO stamp present; marked as unpaid."
+  },
+  "invoices_bank01.pdf#p14": {
+   "source_file": "invoices_bank01.pdf#p14",
+   "supplier_name": "FERRAGENS SOL NASCENTE, LDA",
+   "supplier_nif": "5999100017",
+   "doc_number": "GR FSN2026/0233",
+   "doc_type": "GR",
+   "doc_date": "2026-03-03",
+   "currency": "AKZ",
+   "lines": [
+    {
+     "description": "Cimento Portland 42,5 saco 50kg",
+     "quantity": 40,
+     "unit_price": 0.0,
+     "amount": 0.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Tinta de agua branca 20L",
+     "quantity": 4,
+     "unit_price": 0.0,
+     "amount": 0.0,
+     "vat_rate": 0.0
+    },
+    {
+     "description": "Areia lavada (m3)",
+     "quantity": 3,
+     "unit_price": 0.0,
+     "amount": 0.0,
+     "vat_rate": 0.0
+    }
+   ],
+   "total_net": 0.0,
+   "total_vat": 0.0,
+   "total_gross": 0.0,
+   "retention": 0.0,
+   "vat_summary": [],
+   "paid": false,
+   "notes": "This is a GUIA DE REMESSA (delivery note), not a fiscal invoice — the document footer explicitly states \"SEM VALOR FISCAL\" (no fiscal value). No unit prices, line amounts, VAT rates, VAT summary table, or totals are present on this document. All monetary fields are genuinely unreadable/absent. Doc type \"GR\" used as this is a remessa/delivery note, not a standard invoice type. Buyer is CONSTRUTORA EXEMPLO, LDA, NIF 5999000003."
+  }
+ }
+}

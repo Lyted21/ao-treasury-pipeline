@@ -1,0 +1,6 @@
+﻿LINHA_EXCEL;ORIGEM;FORNECEDOR_NIF;FACTURA;VALOR;CONTA_SUGERIDA;CONFIANCA;PALAVRAS_CHAVE;PORQUE_REVER
+5;invoices_bank01.pdf#p4;5999600062;FR PEN2026/1187;30,000.00;75213;90%;gasoleo -> 75213 (combustiveis);"NIF lido '5999600063' nao existe nos fornecedores; difere num digito (posicao 10) do NIF '5999600062' de POSTO DE COMBUSTIVEL ESTRADA NOVA, LDA - usei esse - CONFIRMAR"
+8;invoices_bank01.pdf#p7;5999800086;FT LV2026/0307;603,630.00;11512;60%;computador, rato optico -> 11512 (equipamento informatico);"DUVIDA DE CONTA: 'Computador portatil 15,6"" i5 16GB' - 'computador' da 11512, mas 'porta' da 7131; com 7131 a factura ia para 7131 - QUAL E A CONTA CERTA?"
+11;invoices_bank01.pdf#p10;5998200027;FT ORV2026/0042;273,600.00;75226;65%;"mao de obra -> 75226 (servico de conservacao e reparacao); (sem palavra-chave: fornecedor OFICINA AUTO RODA VIVA, LDA) -> 75226 (conta por omissao do fornecedor OFICINA AUTO RODA VIVA, LDA)";fornecedor novo - confirmar NIF na AGT
+14;invoices_bank01.pdf#p13;;;489,060.00;4811;65%;(pro-forma: conta decidida pelo tipo de documento);factura PRO-FORMA - nao e documento contabilistico, fica em 4811
+-;invoices_bank01.pdf#p14;5999100017;GR FSN2026/0233;0.00;7131;-;cimento, areia, tinta de agua -> 7131 (material de obra);IGNORADA: guia de remessa da FT FSN2026/0412 (p1) - nao e factura
