@@ -15,7 +15,7 @@ every company, supplier, NIF and bank account in it is invented.
 
 ---
 
-## Try it (2 minutes, no API key)
+## Try it (No API key)
 
 Python 3.12 or newer.
 
